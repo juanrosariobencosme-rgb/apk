@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "warm-orange": "#E07A5F", "error-container": "#ffdad6", "on-background": "#1b1c1a", "on-surface-variant": "#414844", "on-tertiary-container": "#d29895", "on-primary-fixed": "#002114", "surface-dim": "#dbdad7", "primary-container": "#1b4332", "tertiary-fixed-dim": "#f5b7b4", "error": "#ba1a1a", "surface-tint": "#3f6653", "light-green": "#D8F3DC", "on-tertiary-fixed-variant": "#673a39", "outline-variant": "#c1c8c2", "on-primary-fixed-variant": "#274e3d", "inverse-primary": "#a5d0b9", "pure-white": "#FFFFFF", "secondary-fixed": "#b1f0ce", "cream-bg": "#FAF8F5", "primary": "#012d1d", "surface-container-lowest": "#ffffff", "on-tertiary": "#ffffff", "leaf-green": "#2D6A4F", "secondary-container": "#aeeecb", "tertiary-container": "#5a302f", "on-primary": "#ffffff", "on-secondary-container": "#316e52", "dark-gray": "#343A40", "primary-fixed-dim": "#a5d0b9", "outline": "#717973", "surface-container-high": "#eae8e5", "surface-container-low": "#f5f3f0", "primary-fixed": "#c1ecd4", "on-secondary-fixed": "#002114", "surface-container": "#efeeeb", "surface-bright": "#fbf9f6", "on-error-container": "#93000a", "forest-green": "#1B4332", "inverse-on-surface": "#f2f0ed", "on-primary-container": "#86af99", "tertiary": "#401b1b", "on-tertiary-fixed": "#331111", "inverse-surface": "#30312f", "secondary-fixed-dim": "#95d4b3", "on-secondary-fixed-variant": "#0e5138", "on-error": "#ffffff", "surface-variant": "#e4e2df", "surface-container-highest": "#e4e2df", "on-secondary": "#ffffff", "tertiary-fixed": "#ffdad8", "secondary": "#2c694e", "on-surface": "#1b1c1a", "background": "#fbf9f6", "surface": "#fbf9f6" }, borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" }, spacing: { "space-xl": "2rem", "space-md": "1rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "space-lg": "1.5rem", gutter: "1rem", margin: "1rem" }, fontFamily: { "body-sm": ["Inter"], "headline-md": ["Plus Jakarta Sans"], "label-sm": ["Inter"], "headline-sm": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-lg": ["Inter"], "label-md": ["Inter"], "body-md": ["Inter"], body: ["Inter"], headline: ["Plus Jakarta Sans"] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary font-headline font-bold">JD</div><div class="flex flex-col"><span class="text-body-sm text-on-surface-variant">Buenos días,</span><span class="text-label-md font-headline font-bold text-on-surface">Finca Don Juan</span></div></div><div class="flex items-center gap-space-sm"><button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface relative"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-warm-orange"></span></button></div></div></header><main class="flex flex-col relative w-full px-gutter pt-16 pb-24 bg-surface flex-1"><div class="flex flex-col w-full pb-20">
+<!-- Top Summary Banner / Bento Grid Stat Cards -->
+<div class="mb-space-lg">
+<div class="flex items-center justify-between mb-space-sm">
+<h2 class="font-headline-md text-on-surface">Inventario de Cosechas</h2>
+<button class="flex items-center gap-space-xs bg-primary text-on-primary px-space-md py-space-sm rounded-xl font-label-md shadow-sm active:scale-95 transition-transform" onclick="openAddModal()">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Nueva Cosecha</span>
+</button>
+</div>
+<!-- Stats Grid -->
+<div class="grid grid-cols-3 gap-space-sm">
+<div class="bg-surface-container-low p-space-md rounded-xl shadow-[0_4px_12px_rgba(27,67,50,0.04)] flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="text-label-sm text-on-surface-variant">Activos</span>
+<span class="w-7 h-7 rounded-full bg-light-green text-leaf-green flex items-center justify-center material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div>
+<span class="font-headline-md text-on-surface">24</span>
+<p class="text-[10px] text-on-surface-variant">En venta</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl shadow-[0_4px_12px_rgba(27,67,50,0.04)] flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="text-label-sm text-on-surface-variant">Bajo Stock</span>
+<span class="w-7 h-7 rounded-full bg-amber-100 text-amber-700 flex items-center justify-center material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">warning</span>
+</div>
+<div>
+<span class="font-headline-md text-amber-800">4</span>
+<p class="text-[10px] text-amber-700/80">&lt; 15 unidades</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl shadow-[0_4px_12px_rgba(27,67,50,0.04)] flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="text-label-sm text-on-surface-variant">Agotados</span>
+<span class="w-7 h-7 rounded-full bg-error-container text-error flex items-center justify-center material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">block</span>
+</div>
+<div>
+<span class="font-headline-md text-error">2</span>
+<p class="text-[10px] text-on-surface-variant">Pausados</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Search & Quick Filters -->
+<div class="mb-space-md space-y-space-sm">
+<div class="relative flex items-center">
+<span class="absolute left-space-md material-symbols-outlined text-outline text-[20px]">search</span>
+<input class="w-full bg-surface-container-low text-on-surface placeholder:text-outline py-3 pl-11 pr-space-md rounded-xl font-body-md outline-none focus:ring-2 focus:ring-forest-green transition-all shadow-[0_2px_8px_rgba(0,0,0,0.02)]" placeholder="Buscar por nombre o variedad..." type="text"/>
+<button class="absolute right-space-sm w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+</div>
+<!-- Filter Chips -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-space-xs no-scrollbar">
+<button class="px-space-md py-space-xs rounded-full bg-primary text-on-primary font-label-md text-xs whitespace-nowrap shadow-sm">Todos (30)</button>
+<button class="px-space-md py-space-xs rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-xs whitespace-nowrap">Activos (24)</button>
+<button class="px-space-md py-space-xs rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-xs whitespace-nowrap">Bajo stock (4)</button>
+<button class="px-space-md py-space-xs rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-xs whitespace-nowrap">Agotados (2)</button>
+</div>
+</div>
+<!-- Product Inventory List -->
+<div class="space-y-space-md">
+<!-- Item 1: Normal Stock -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_4px_16px_rgba(27,67,50,0.04)] transition-all">
+<div class="flex items-start gap-space-md">
+<div class="w-16 h-16 rounded-lg bg-cover bg-center shrink-0 shadow-sm" data-alt="Fresh ripe organic avocados harvested in Dominican Republic, arranged neatly on a warm textured wooden surface, natural daylight, vibrant green tones, high detail macro photography style." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCjoKEX-7M88zCzkyOQweXo1f0REjAt9c9KKcdnVe7psJ1XAqrR0TXnbscgw7X-VvxlxFTfgU-h_hcw5mpqV5vfGO-LHKdTGbMt3u3D2ZgjMdsgIcFYcCUg3IyT4YNIsBiD8mtFAJ3pDv5W3HmChXyyowdfFZm8faEXp-TDYeP1GHKXf5_s1CcClT52lTDjvSvX216fF7sUcZbX70ZuPkqkN5gSrF5TZJDH2mqETdNW')"></div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-space-xs">
+<div>
+<span class="inline-block px-2 py-0.5 rounded bg-light-green text-leaf-green font-label-sm text-[10px] mb-0.5">Fruta fresca</span>
+<h3 class="font-headline-sm text-on-surface truncate">Aguacate Hass</h3>
+</div>
+<span class="font-headline-sm text-primary">RD$ 75 <span class="text-body-sm font-normal text-on-surface-variant">/ un</span></span>
+</div>
+<p class="text-body-sm text-on-surface-variant mt-0.5">Variedad exportación • Calidad Extra</p>
+<!-- Stock Level Indicator -->
+<div class="mt-space-sm">
+<div class="flex justify-between items-center text-body-sm mb-1">
+<span class="text-on-surface-variant">Stock disponible:</span>
+<span class="font-headline-sm text-leaf-green">145 unidades</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="bg-leaf-green h-full rounded-full" style="width: 85%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Actions Footer -->
+<div class="mt-space-md pt-space-sm flex items-center justify-between border-t border-surface-container/60">
+<span class="text-[11px] text-on-surface-variant flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-leaf-green inline-block"></span> Publicado hace 2 días
+        </span>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm flex items-center gap-1 transition-colors" onclick="openStockModal('Aguacate Hass', 145)">
+<span class="material-symbols-outlined text-[16px]">inventory</span>
+<span>Stock</span>
+</button>
+<button class="px-space-sm py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm flex items-center gap-1 transition-colors" onclick="openPriceModal('Aguacate Hass', 75)">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+<span>Precio</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant flex items-center justify-center transition-colors" onclick="togglePause(this)" title="Pausar publicación">
+<span class="material-symbols-outlined text-[18px]">pause_circle</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 2: Low Stock Alert -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_4px_16px_rgba(27,67,50,0.04)] transition-all border-l-4 border-amber-500">
+<div class="flex items-start gap-space-md">
+<div class="w-16 h-16 rounded-lg bg-cover bg-center shrink-0 shadow-sm" data-alt="Fresh organic criollo lemons close up shot in a rustic woven basket, bright citrus green and yellow hues, warm rural Dominican Republic sunlight." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDUwY3mBrRRLl-eGNrfKrFFfCY_AAQiPGpIzCzmIooGDE5LfldrN8DXJ3rSg7hcmvSa9ao1dVfn6n9BYFhqX2zvSIR2x3DPbhc-mMvSY9Q2ryEet5hgFD47BMfBVa1s4eeV8aYGe9Mjbf_q2o3lH_OYYBeAxqr-8FbsLnKjE2mY3kir9TYeBHJMF5TNX7BjOiabxm9SthtaeLt7sv5Hnffku6YJfp5gf6IuKroNpmpy')"></div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-space-xs">
+<div>
+<span class="inline-block px-2 py-0.5 rounded bg-amber-100 text-amber-800 font-label-sm text-[10px] mb-0.5">Cítricos</span>
+<h3 class="font-headline-sm text-on-surface truncate">Limón Persa</h3>
+</div>
+<span class="font-headline-sm text-primary">RD$ 45 <span class="text-body-sm font-normal text-on-surface-variant">/ lb</span></span>
+</div>
+<p class="text-body-sm text-on-surface-variant mt-0.5">Jugoso • Sin semillas</p>
+<!-- Stock Level Indicator -->
+<div class="mt-space-sm">
+<div class="flex justify-between items-center text-body-sm mb-1">
+<span class="text-amber-700 font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">warning</span> Bajo stock:
+              </span>
+<span class="font-headline-sm text-amber-700">12 lbs</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="bg-amber-500 h-full rounded-full" style="width: 15%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Actions Footer -->
+<div class="mt-space-md pt-space-sm flex items-center justify-between border-t border-surface-container/60">
+<span class="text-[11px] text-amber-700 font-medium">¡Quedan pocas unidades!</span>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-1.5 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-900 font-label-sm flex items-center gap-1 transition-colors" onclick="openStockModal('Limón Persa', 12)">
+<span class="material-symbols-outlined text-[16px]">add_box</span>
+<span>Recargar</span>
+</button>
+<button class="px-space-sm py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm flex items-center gap-1 transition-colors" onclick="openPriceModal('Limón Persa', 45)">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+<span>Precio</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant flex items-center justify-center transition-colors" onclick="togglePause(this)" title="Pausar publicación">
+<span class="material-symbols-outlined text-[18px]">pause_circle</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 3: Normal Stock (Cacao) -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_4px_16px_rgba(27,67,50,0.04)] transition-all">
+<div class="flex items-start gap-space-md">
+<div class="w-16 h-16 rounded-lg bg-cover bg-center shrink-0 shadow-sm" data-alt="Raw organic cocoa pods fresh from the tree, rich warm earthy brown and yellow tones, artisan Dominican agricultural produce." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBsnjHwutdqxXZVJyK4tsh89Gt67MueJ7Xl_gekpOcrgBDTOos_CckxDgAAsUc3bu11646zeRLKXU3Ph64ASkLmUKWulXIml-vNeKcWlSxrpdq4B_x9Bzct0MQ6I_MgrlCbPyH8eJmlarNw8F2XQ20UU0gkV9g9QCKf5ABasCHpHeGuyD7JnbTwu6u6h1hrh_YSX_UuxLDWGIALRqMI-zZNNUuf3DLmJqcAOCvq4RQD')"></div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-space-xs">
+<div>
+<span class="inline-block px-2 py-0.5 rounded bg-light-green text-leaf-green font-label-sm text-[10px] mb-0.5">Granos</span>
+<h3 class="font-headline-sm text-on-surface truncate">Cacao Orgánico</h3>
+</div>
+<span class="font-headline-sm text-primary">RD$ 180 <span class="text-body-sm font-normal text-on-surface-variant">/ lb</span></span>
+</div>
+<p class="text-body-sm text-on-surface-variant mt-0.5">Baba y Seco • Fermentación natural</p>
+<!-- Stock Level Indicator -->
+<div class="mt-space-sm">
+<div class="flex justify-between items-center text-body-sm mb-1">
+<span class="text-on-surface-variant">Stock disponible:</span>
+<span class="font-headline-sm text-leaf-green">320 lbs</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="bg-leaf-green h-full rounded-full" style="width: 70%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Actions Footer -->
+<div class="mt-space-md pt-space-sm flex items-center justify-between border-t border-surface-container/60">
+<span class="text-[11px] text-on-surface-variant flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-leaf-green inline-block"></span> Publicado hace 1 semana
+        </span>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm flex items-center gap-1 transition-colors" onclick="openStockModal('Cacao Orgánico', 320)">
+<span class="material-symbols-outlined text-[16px]">inventory</span>
+<span>Stock</span>
+</button>
+<button class="px-space-sm py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm flex items-center gap-1 transition-colors" onclick="openPriceModal('Cacao Orgánico', 180)">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+<span>Precio</span>
+</button>
+<button class="w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface-variant flex items-center justify-center transition-colors" onclick="togglePause(this)" title="Pausar publicación">
+<span class="material-symbols-outlined text-[18px]">pause_circle</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 4: Out of Stock -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_4px_16px_rgba(27,67,50,0.04)] transition-all opacity-80">
+<div class="flex items-start gap-space-md">
+<div class="w-16 h-16 rounded-lg bg-cover bg-center shrink-0 shadow-sm grayscale" data-alt="Fresh ripe mangoes pile in a wooden crate, warm Caribbean tropical fruit farm aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBYh-dgKOszpTcbokEJxD5TnColfg2FUGOM-f1msM6o5nAQwjhhanz81QG4s0_Djsfv6ur-bEbgiIeMrbnABbuHqi5cu1IyGGVc6npG9c8A8br7zcckn9otepGorV81ZIKHzY5YPlHRmQtCuquOjBajbMnAhGeaBudYaoxSfDMJpRa82yRUX_AftKCQnaaKw_JpuEUXQztNPgiKnxernIp7rSStvHZ9i8rAnjFBR4kv')"></div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-space-xs">
+<div>
+<span class="inline-block px-2 py-0.5 rounded bg-error-container text-error font-label-sm text-[10px] mb-0.5">Agotado</span>
+<h3 class="font-headline-sm text-on-surface truncate">Mango Banilejo</h3>
+</div>
+<span class="font-headline-sm text-on-surface-variant">RD$ 35 <span class="text-body-sm font-normal text-on-surface-variant">/ un</span></span>
+</div>
+<p class="text-body-sm text-on-surface-variant mt-0.5">Temporada finalizada</p>
+<!-- Stock Level Indicator -->
+<div class="mt-space-sm">
+<div class="flex justify-between items-center text-body-sm mb-1">
+<span class="text-error font-medium">Sin stock:</span>
+<span class="font-headline-sm text-error">0 unidades</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="bg-error h-full rounded-full" style="width: 0%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Actions Footer -->
+<div class="mt-space-md pt-space-sm flex items-center justify-between border-t border-surface-container/60">
+<span class="text-[11px] text-error font-medium">Pausado automáticamente</span>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-1.5 rounded-lg bg-primary text-on-primary font-label-sm flex items-center gap-1 transition-colors shadow-sm" onclick="openStockModal('Mango Banilejo', 0)">
+<span class="material-symbols-outlined text-[16px]">add_box</span>
+<span>Reponer Cosecha</span>
+</button>
+<button class="px-space-sm py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-sm flex items-center gap-1 transition-colors" onclick="openPriceModal('Mango Banilejo', 35)">
+<span class="material-symbols-outlined text-[16px]">edit</span>
+<span>Precio</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating / Quick Add Action Button Alternative for thumb reach -->
+<div class="fixed bottom-24 right-gutter z-40">
+<button class="w-14 h-14 rounded-full bg-warm-orange text-pure-white shadow-xl flex items-center justify-center active:scale-95 transition-transform" onclick="openAddModal()">
+<span class="material-symbols-outlined text-[28px]">add</span>
+</button>
+</div>
+<!-- Modal Template (Hidden by default, can be toggled via JS) -->
+<div class="fixed inset-0 z-50 bg-on-surface/40 backdrop-blur-sm hidden items-center justify-center p-gutter" id="actionModal">
+<div class="bg-surface-container-lowest w-full max-w-sm rounded-2xl p-space-lg shadow-2xl space-y-space-md animate-in fade-in zoom-in duration-200">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-md text-on-surface" id="modalTitle">Actualizar Stock</h3>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant" onclick="closeModal()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<p class="text-body-md text-on-surface-variant" id="modalSubtitle">Modifica la cantidad disponible para la venta en tiempo real.</p>
+<div class="space-y-space-xs">
+<label class="text-label-sm text-on-surface-variant font-medium" id="modalInputLabel">Nueva cantidad en stock</label>
+<div class="relative flex items-center">
+<input class="w-full bg-surface-container-low text-on-surface py-3 px-space-md rounded-xl font-headline-md outline-none focus:ring-2 focus:ring-forest-green" id="modalInput" type="number" value="100"/>
+</div>
+</div>
+<div class="flex items-center gap-space-sm pt-space-xs">
+<button class="flex-1 py-3 rounded-xl bg-surface-container text-on-surface font-label-md" onclick="closeModal()">Cancelar</button>
+<button class="flex-1 py-3 rounded-xl bg-primary text-on-primary font-label-md shadow-sm" onclick="saveModal()">Guardar cambios</button>
+</div>
+</div>
+</div>
+<!-- Script for local UI interactivity -->
+<script>
+    function openStockModal(itemName, currentStock) {
+      document.getElementById('modalTitle').innerText = 'Stock: ' + itemName;
+      document.getElementById('modalSubtitle').innerText = 'Actualiza las unidades disponibles actualmente en la finca.';
+      document.getElementById('modalInputLabel').innerText = 'Cantidad actual disponible';
+      document.getElementById('modalInput').value = currentStock;
+      document.getElementById('actionModal').classList.remove('hidden');
+      document.getElementById('actionModal').classList.add('flex');
+    }
+
+    function openPriceModal(itemName, currentPrice) {
+      document.getElementById('modalTitle').innerText = 'Precio: ' + itemName;
+      document.getElementById('modalSubtitle').innerText = 'Establece el precio por unidad o por lote en pesos dominicanos (RD$).';
+      document.getElementById('modalInputLabel').innerText = 'Precio en RD$';
+      document.getElementById('modalInput').value = currentPrice;
+      document.getElementById('actionModal').classList.remove('hidden');
+      document.getElementById('actionModal').classList.add('flex');
+    }
+
+    function openAddModal() {
+      document.getElementById('modalTitle').innerText = 'Nueva Cosecha';
+      document.getElementById('modalSubtitle').innerText = 'Registra un nuevo producto disponible en tu finca.';
+      document.getElementById('modalInputLabel').innerText = 'Nombre del producto y variedad';
+      document.getElementById('modalInput').type = 'text';
+      document.getElementById('modalInput').value = 'Ej. Tomates bugalú';
+      document.getElementById('actionModal').classList.remove('hidden');
+      document.getElementById('actionModal').classList.add('flex');
+    }
+
+    function closeModal() {
+      document.getElementById('actionModal').classList.add('hidden');
+      document.getElementById('actionModal').classList.remove('flex');
+    }
+
+    function saveModal() {
+      // Simple feedback simulation
+      closeModal();
+      // Reset input type for safety
+      document.getElementById('modalInput').type = 'number';
+    }
+
+    function togglePause(btn) {
+      const card = btn.closest('.bg-surface-container-lowest');
+      const isPaused = card.style.opacity === '0.5';
+      if (isPaused) {
+        card.style.opacity = '1';
+        btn.innerHTML = '<span class="material-symbols-outlined text-[18px]">pause_circle</span>';
+        btn.title = 'Pausar publicación';
+      } else {
+        card.style.opacity = '0.5';
+        btn.innerHTML = '<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: \'FILL\' 1;">play_circle</span>';
+        btn.title = 'Reanudar publicación';
+      }
+    }
+  </script>
+</div></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-1px_8px_rgba(0,0,0,0.04)]" data-active-classes="text-leaf-green bg-leaf-green/10 font-bold"><div class="flex justify-around items-center h-20 px-space-xs"><a class="flex flex-col items-center justify-center gap-space-xs w-12 h-14 rounded-xl text-on-surface-variant transition-all" data-path="inicio" href="#"><span class="material-symbols-outlined text-[22px]">home</span><span class="text-[10px]">Inicio</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-12 h-14 rounded-xl text-on-surface-variant transition-all" data-path="productos" href="#"><span class="material-symbols-outlined text-[22px]">inventory_2</span><span class="text-[10px]">Productos</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-12 h-14 rounded-xl text-on-surface-variant transition-all" data-path="inventario-cosechas" href="#"><span class="material-symbols-outlined text-[22px]">agriculture</span><span class="text-[10px]">Cosechas</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-12 h-14 rounded-xl bg-primary text-on-primary shadow-lg transition-all" data-path="publicar" href="#"><span class="material-symbols-outlined text-[26px]">add</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-12 h-14 rounded-xl text-on-surface-variant transition-all" data-path="ventas-estadisticas" href="#"><span class="material-symbols-outlined text-[22px]">bar_chart</span><span class="text-[10px]">Ventas</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-12 h-14 rounded-xl text-on-surface-variant transition-all" data-path="pedidos" href="#"><span class="material-symbols-outlined text-[22px]">receipt_long</span><span class="text-[10px]">Pedidos</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-12 h-14 rounded-xl text-on-surface-variant transition-all" data-path="perfil" href="#"><span class="material-symbols-outlined text-[22px]">person</span><span class="text-[10px]">Perfil</span></a></div></nav></body></html>

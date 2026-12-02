@@ -1,0 +1,6 @@
+{
+  "name": "Mano a Mano",
+  "description": "Mercado agrícola y de mariscos directo de la República Dominicana. Conecta productores locales, pescadores y compradores sin intermediarios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

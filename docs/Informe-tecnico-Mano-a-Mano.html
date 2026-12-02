@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Informe técnico | De Mano en Mano</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --green: #1b4332;
+        --leaf: #40916c;
+        --ink: #1d2923;
+        --muted: #64736a;
+        --line: #dce5df;
+        --paper: #ffffff;
+        --wash: #f3f7f4;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: #e9efeb;
+        color: var(--ink);
+        font-family: "Segoe UI", Arial, sans-serif;
+        font-size: 15px;
+        line-height: 1.55;
+      }
+
+      main {
+        width: min(940px, calc(100% - 32px));
+        margin: 28px auto;
+        padding: 48px 58px;
+        background: var(--paper);
+        box-shadow: 0 12px 40px rgb(27 67 50 / 12%);
+      }
+
+      header {
+        padding: 28px 30px;
+        border-radius: 20px;
+        background: var(--green);
+        color: #fff;
+      }
+
+      header p {
+        margin: 4px 0 0;
+        color: #d5e7db;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 34px;
+        line-height: 1.15;
+      }
+
+      h2 {
+        margin: 34px 0 12px;
+        padding-bottom: 7px;
+        border-bottom: 2px solid var(--line);
+        color: var(--green);
+        font-size: 22px;
+      }
+
+      h3 {
+        margin: 20px 0 7px;
+        color: var(--green);
+        font-size: 17px;
+      }
+
+      p {
+        margin: 8px 0;
+      }
+
+      ul {
+        margin: 8px 0;
+        padding-left: 22px;
+      }
+
+      li {
+        margin: 5px 0;
+      }
+
+      .eyebrow {
+        color: var(--leaf);
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+      }
+
+      .summary {
+        margin-top: 20px;
+        padding: 18px 20px;
+        border-left: 4px solid var(--leaf);
+        border-radius: 8px;
+        background: var(--wash);
+      }
+
+      .callout {
+        padding: 13px 16px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--wash);
+        color: var(--muted);
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 12px 0 20px;
+      }
+
+      th,
+      td {
+        padding: 10px 11px;
+        border: 1px solid var(--line);
+        text-align: left;
+        vertical-align: top;
+      }
+
+      th {
+        width: 22%;
+        background: var(--wash);
+        color: var(--green);
+      }
+
+      code {
+        padding: 1px 5px;
+        border-radius: 4px;
+        background: var(--wash);
+        font-family: Consolas, monospace;
+        font-size: 0.92em;
+      }
+
+      .screenshots {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+        align-items: start;
+      }
+
+      figure {
+        margin: 0;
+        padding: 12px;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        background: #fbfcfb;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      figure img {
+        display: block;
+        width: min(100%, 390px);
+        height: auto;
+        margin: 0 auto;
+        border: 1px solid #e4e9e5;
+        border-radius: 8px;
+      }
+
+      figcaption {
+        margin-top: 10px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      figcaption strong {
+        display: block;
+        margin-bottom: 3px;
+        color: var(--green);
+        font-size: 13px;
+      }
+
+      footer {
+        margin-top: 32px;
+        padding-top: 12px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      @media (max-width: 700px) {
+        main {
+          width: 100%;
+          margin: 0;
+          padding: 22px 18px;
+        }
+
+        h1 {
+          font-size: 29px;
+        }
+
+        .screenshots {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media print {
+        @page {
+          size: letter;
+          margin: 0.55in;
+        }
+
+        body {
+          background: #fff;
+          font-size: 10.5pt;
+        }
+
+        main {
+          width: 100%;
+          margin: 0;
+          padding: 0;
+          box-shadow: none;
+        }
+
+        header {
+          print-color-adjust: exact;
+          -webkit-print-color-adjust: exact;
+        }
+
+        h2,
+        h3 {
+          break-after: avoid;
+          page-break-after: avoid;
+        }
+
+        figure {
+          break-inside: avoid;
+          page-break-inside: avoid;
+        }
+
+        figure img {
+          max-height: 6.7in;
+          object-fit: contain;
+        }
+
+        .screenshots {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 12px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="eyebrow" style="color: #b7e4c7">Documento del proyecto</div>
+        <h1>De Mano en Mano</h1>
+        <p>Informe técnico, tecnologías y capturas móviles</p>
+        <p>1 de diciembre de 2026</p>
+      </header>
+
+      <section class="summary">
+        <strong>Resumen.</strong>
+        Plataforma web móvil/PWA para conectar compradores y productores agrícolas
+        dominicanos. Este informe describe el código y las dependencias presentes en
+        el repositorio, además de las mejoras de mensajes, reclamos y asignación de
+        fletes.
+      </section>
+
+      <h2>Mejoras funcionales incluidas</h2>
+      <ul>
+        <li>
+          <strong>Acceso rápido al chat:</strong> el seguimiento del pedido muestra
+          el icono de mensajes junto a la acción de contacto, incluso cuando todavía
+          no hay datos de ubicación del conductor.
+        </li>
+        <li>
+          <strong>Mensajes sin leer:</strong> distintivos visibles en la navegación y
+          en la bandeja. Los contadores se calculan por destinatario y se marcan como
+          leídos al abrir la conversación.
+        </li>
+        <li>
+          <strong>Reclamos con evidencia:</strong> el comprador puede adjuntar hasta
+          tres imágenes o videos, de hasta 4 MB cada archivo. El productor consulta
+          la evidencia en «Reclamaciones de compradores» y envía desde ahí una
+          respuesta concreta que queda asociada al reclamo del comprador.
+        </li>
+        <li>
+          <strong>Acceso del productor a los reclamos:</strong> el panel del productor
+          tiene un acceso «Reclamaciones» con el conteo de reclamos pendientes.
+        </li>
+        <li>
+          <strong>Flete de terceros:</strong> el perfil permite indicar que no se
+          cuenta con flete propio y agregar transportistas externos.
+        </li>
+        <li>
+          <strong>Límite por conductor:</strong> cada conductor puede tener hasta
+          cinco viajes activos. La lista informa la ocupación, excluye conductores
+          que llegaron al límite y el servidor vuelve a validar la asignación.
+        </li>
+      </ul>
+
+      <h2>Lenguajes y frameworks</h2>
+      <table>
+        <tbody>
+          <tr>
+            <th>Lenguajes</th>
+            <td>TypeScript, TSX/React, JavaScript, CSS y JSON.</td>
+          </tr>
+          <tr>
+            <th>Interfaz</th>
+            <td>
+              React 19, Tailwind CSS 4, Lucide React para iconos y Motion para
+              animaciones.
+            </td>
+          </tr>
+          <tr>
+            <th>Servidor</th>
+            <td>Node.js, Express 4 y WebSocket mediante <code>ws</code>.</td>
+          </tr>
+          <tr>
+            <th>Build</th>
+            <td>
+              Vite 8, TypeScript 7 y <code>vite-plugin-pwa</code> para la
+              aplicación web progresiva.
+            </td>
+          </tr>
+          <tr>
+            <th>Móvil</th>
+            <td>
+              Capacitor 8 y Gradle para empaquetar y compilar la aplicación
+              Android.
+            </td>
+          </tr>
+          <tr>
+            <th>Mapas</th>
+            <td>Leaflet para representar mapas y recorridos de entrega.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>APIs e integraciones</h2>
+      <table>
+        <tbody>
+          <tr>
+            <th>API del proyecto</th>
+            <td>
+              Rutas REST del servidor Express (<code>/api/orders</code>,
+              <code>/api/products</code>, <code>/api/chats</code>,
+              <code>/api/claims</code>, entre otras) y WebSocket en
+              <code>/ws</code> para sincronizar chat, pedidos y seguimiento.
+            </td>
+          </tr>
+          <tr>
+            <th>Firebase / Google</th>
+            <td>
+              Firebase Authentication con Google OAuth y Firestore para perfiles
+              asociados a cuentas Google.
+            </td>
+          </tr>
+          <tr>
+            <th>Rutas y mapas</th>
+            <td>
+              OSRM público para geometría de rutas y teselas de OpenStreetMap
+              mostradas con Leaflet.
+            </td>
+          </tr>
+          <tr>
+            <th>Ubicación</th>
+            <td>
+              Capacitor Geolocation en Android y la API de geolocalización del
+              navegador en web.
+            </td>
+          </tr>
+          <tr>
+            <th>Pagos</th>
+            <td>
+              El checkout registra el método acordado con el productor. No hay
+              pasarela integrada ni cobro con tarjeta, confirmación automática
+              de transferencias o reembolsos.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Datos y persistencia</h2>
+      <ul>
+        <li>
+          <strong>Firestore:</strong> perfiles de usuario vinculados a Google,
+          mediante documentos de la colección <code>users</code>.
+        </li>
+        <li>
+          <strong>Estado del servidor:</strong> pedidos, chats, reclamos, productos
+          y seguimiento se persisten en el archivo JSON local
+          <code>.data/realtime_state.json</code> (el directorio puede configurarse
+          con <code>DATA_DIR</code>).
+        </li>
+        <li>
+          <strong>Datos del dispositivo:</strong> algunos datos de sesión y de la
+          experiencia local se guardan en <code>localStorage</code>.
+        </li>
+        <li>
+          <strong>PostgreSQL / Drizzle:</strong> hay dependencias declaradas
+          (<code>pg</code>, <code>drizzle-orm</code> y <code>drizzle-kit</code>),
+          pero no se encontró una conexión activa ni un esquema de aplicación
+          utilizándolas. No se presenta PostgreSQL como base de datos operativa.
+        </li>
+      </ul>
+
+      <h2>Estado de preparación para producción</h2>
+      <ul>
+        <li>
+          Los APK requieren un backend desplegado con HTTPS configurado mediante
+          <code>VITE_API_BASE_URL</code>. El build Android se detiene si falta esa
+          configuración.
+        </li>
+        <li>
+          La API REST y WebSocket no verifican todavía los tokens de Firebase ni
+          aplican autorización por usuario/rol; no se deben exponer a compradores
+          reales hasta cerrar ese requisito.
+        </li>
+        <li>
+          El estado operativo se guarda en un JSON local, no en una base de datos
+          compartida y durable para producción.
+        </li>
+        <li>
+          Los pagos, reembolsos, notificaciones push y verificación de cuentas no
+          están integrados como servicios automáticos.
+        </li>
+      </ul>
+
+      <h2>Herramientas y validación</h2>
+      <ul>
+        <li>npm para dependencias y scripts de desarrollo/build.</li>
+        <li>Vite para desarrollo local y compilación web.</li>
+        <li>Capacitor CLI y Gradle para sincronización y compilación Android.</li>
+        <li>Firebase SDK para acceso con Google y perfiles en Firestore.</li>
+        <li>
+          Verificación realizada: <code>npm run lint</code> y
+          <code>npm run build</code>, ambos completados correctamente. La
+          compilación informa una advertencia de tamaño de bundle superior a 500 kB.
+        </li>
+        <li>No hay pruebas automatizadas de integración para los flujos completos.</li>
+      </ul>
+
+      <h2>Capturas de pantalla móvil</h2>
+      <p class="callout">
+        Capturas tomadas desde la aplicación servida en
+        <code>http://localhost:3000</code> a 390 × 844 px. Se usó un navegador
+        aislado y datos sintéticos de demostración; no se modificó la sesión
+        compartida ni se incluyeron datos reales de compradores.
+      </p>
+      <div class="screenshots">
+        <figure>
+          <img
+            src="capturas-moviles/01-reclamo-comprador.png"
+            alt="Formulario móvil de reclamo con control para subir imagen o video"
+          />
+          <figcaption>
+            <strong>1. Reclamo del comprador</strong>
+            Formulario del pedido, descripción y carga de imágenes o videos.
+          </figcaption>
+        </figure>
+        <figure>
+          <img
+            src="capturas-moviles/02-respuesta-productor.png"
+            alt="Bandeja de reclamos del productor con campo de respuesta"
+          />
+          <figcaption>
+            <strong>2. Respuesta del productor</strong>
+            Bandeja «Reclamaciones de compradores» y envío de una respuesta.
+          </figcaption>
+        </figure>
+        <figure>
+          <img
+            src="capturas-moviles/03-mensajes-no-leidos.png"
+            alt="Bandeja móvil de mensajes con contador de mensajes sin leer"
+          />
+          <figcaption>
+            <strong>3. Mensajes sin leer</strong>
+            Distintivo numérico de mensajes pendientes en la navegación móvil.
+          </figcaption>
+        </figure>
+        <figure>
+          <img
+            src="capturas-moviles/04-panel-productor.png"
+            alt="Panel móvil del productor con accesos y contador de reclamos"
+          />
+          <figcaption>
+            <strong>4. Panel del productor</strong>
+            Acceso a reclamos, pedidos pendientes e indicador de mensajes.
+          </figcaption>
+        </figure>
+        <figure>
+          <img
+            src="capturas-moviles/05-asignacion-cinco-viajes.png"
+            alt="Pedido móvil con asignación de conductor y límite de viajes"
+          />
+          <figcaption>
+            <strong>5. Asignación de conductor</strong>
+            La vista de pedidos informa el máximo de cinco viajes activos por
+            conductor.
+          </figcaption>
+        </figure>
+        <figure>
+          <img
+            src="capturas-moviles/06-seguimiento-y-chat.png"
+            alt="Seguimiento móvil con botones de chat, llamada y WhatsApp"
+          />
+          <figcaption>
+            <strong>6. Seguimiento y contacto</strong>
+            Identificación de la unidad y acceso directo al chat, llamada y
+            WhatsApp.
+          </figcaption>
+        </figure>
+        <figure>
+          <img
+            src="capturas-moviles/07-flete-de-tercero.png"
+            alt="Perfil móvil que permite agregar un flete de tercero y conductores"
+          />
+          <figcaption>
+            <strong>7. Flete de tercero</strong>
+            Opción «No tengo flete propio», transportista externo y gestión de
+            conductores.
+          </figcaption>
+        </figure>
+      </div>
+
+      <footer>
+        Informe preparado a partir del código, manifiestos y pantallas del
+        repositorio De Mano en Mano. Las capturas son ilustrativas y utilizan
+        información ficticia.
+      </footer>
+    </main>
+  </body>
+</html>

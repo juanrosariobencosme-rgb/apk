@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "warm-orange": "#E07A5F", "error-container": "#ffdad6", "on-background": "#1b1c1a", "on-surface-variant": "#414844", "on-tertiary-container": "#d29895", "on-primary-fixed": "#002114", "surface-dim": "#dbdad7", "primary-container": "#1b4332", "tertiary-fixed-dim": "#f5b7b4", "error": "#ba1a1a", "surface-tint": "#3f6653", "light-green": "#D8F3DC", "on-tertiary-fixed-variant": "#673a39", "outline-variant": "#c1c8c2", "on-primary-fixed-variant": "#274e3d", "inverse-primary": "#a5d0b9", "pure-white": "#FFFFFF", "secondary-fixed": "#b1f0ce", "cream-bg": "#FAF8F5", "primary": "#012d1d", "surface-container-lowest": "#ffffff", "on-tertiary": "#ffffff", "leaf-green": "#2D6A4F", "secondary-container": "#aeeecb", "tertiary-container": "#5a302f", "on-primary": "#ffffff", "on-secondary-container": "#316e52", "dark-gray": "#343A40", "primary-fixed-dim": "#a5d0b9", "outline": "#717973", "surface-container-high": "#eae8e5", "surface-container-low": "#f5f3f0", "primary-fixed": "#c1ecd4", "on-secondary-fixed": "#002114", "surface-container": "#efeeeb", "surface-bright": "#fbf9f6", "on-error-container": "#93000a", "forest-green": "#1B4332", "inverse-on-surface": "#f2f0ed", "on-primary-container": "#86af99", "tertiary": "#401b1b", "on-tertiary-fixed": "#331111", "inverse-surface": "#30312f", "secondary-fixed-dim": "#95d4b3", "on-secondary-fixed-variant": "#0e5138", "on-error": "#ffffff", "surface-variant": "#e4e2df", "surface-container-highest": "#e4e2df", "on-secondary": "#ffffff", "tertiary-fixed": "#ffdad8", "secondary": "#2c694e", "on-surface": "#1b1c1a", "background": "#fbf9f6", "surface": "#fbf9f6" }, borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" }, spacing: { "space-xl": "2rem", "space-md": "1rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "space-lg": "1.5rem", gutter: "1rem", margin: "1rem" }, fontFamily: { "body-sm": ["Inter"], "headline-md": ["Plus Jakarta Sans"], "label-sm": ["Inter"], "headline-sm": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-lg": ["Inter"], "label-md": ["Inter"], "body-md": ["Inter"], body: ["Inter"], headline: ["Plus Jakarta Sans"] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-sm"><button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface" onclick="history.back()"><span class="material-symbols-outlined text-[20px]">arrow_back</span></button><span class="text-headline-sm font-headline font-bold text-on-surface">Checkout</span></div></div></header><main class="flex flex-col relative w-full px-gutter pt-16 pb-8 bg-surface flex-1"><div class="flex flex-col w-full pb-24">
+<!-- Progress Bar / Step Indicator -->
+<div class="flex items-center justify-between mb-space-lg px-2">
+<div class="flex flex-col items-center flex-1">
+<div class="w-8 h-8 rounded-full bg-forest-green text-on-primary flex items-center justify-center font-headline-sm text-sm transition-all shadow-sm" id="step-dot-1">1</div>
+<span class="text-body-sm text-forest-green mt-1 font-semibold">Entrega</span>
+</div>
+<div class="h-[2px] flex-1 bg-surface-container-high mx-1 -mt-4"></div>
+<div class="flex flex-col items-center flex-1">
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center font-headline-sm text-sm transition-all" id="step-dot-2">2</div>
+<span class="text-body-sm text-on-surface-variant mt-1">Método</span>
+</div>
+<div class="h-[2px] flex-1 bg-surface-container-high mx-1 -mt-4"></div>
+<div class="flex flex-col items-center flex-1">
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center font-headline-sm text-sm transition-all" id="step-dot-3">3</div>
+<span class="text-body-sm text-on-surface-variant mt-1">Pago</span>
+</div>
+<div class="h-[2px] flex-1 bg-surface-container-high mx-1 -mt-4"></div>
+<div class="flex flex-col items-center flex-1">
+<div class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center font-headline-sm text-sm transition-all" id="step-dot-4">4</div>
+<span class="text-body-sm text-on-surface-variant mt-1">Resumen</span>
+</div>
+</div>
+<!-- Step 1: Entrega -->
+<div class="flex flex-col gap-space-md animate-fadeIn" id="checkout-step-1">
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-[0_4px_12px_rgba(27,67,50,0.06)] flex flex-col gap-space-md">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-forest-green" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+<h2 class="font-headline-md text-headline-sm text-forest-green">Información de Destino</h2>
+</div>
+<div class="flex flex-col gap-space-sm">
+<label class="text-label-md text-on-surface">Nombre completo</label>
+<div class="flex items-center bg-surface-container-low rounded-lg px-3 py-3 gap-2">
+<span class="material-symbols-outlined text-outline text-[20px]">person</span>
+<input class="bg-transparent w-full outline-none text-body-md text-on-surface placeholder:text-outline" placeholder="Ej. Juan Pérez" type="text" value="Mariana Gómez"/>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm">
+<label class="text-label-md text-on-surface">Teléfono de contacto</label>
+<div class="flex items-center bg-surface-container-low rounded-lg px-3 py-3 gap-2">
+<span class="material-symbols-outlined text-outline text-[20px]">phone</span>
+<input class="bg-transparent w-full outline-none text-body-md text-on-surface placeholder:text-outline" placeholder="Ej. 809-000-0000" type="tel" value="829-555-1234"/>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<div class="flex flex-col gap-space-sm">
+<label class="text-label-md text-on-surface">Provincia</label>
+<div class="flex items-center bg-surface-container-low rounded-lg px-3 py-3 gap-2">
+<span class="material-symbols-outlined text-outline text-[20px]">map</span>
+<select class="bg-transparent w-full outline-none text-body-md text-on-surface">
+<option>La Vega</option>
+<option>Santiago</option>
+<option>Santo Domingo</option>
+<option>Constanza</option>
+</select>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm">
+<label class="text-label-md text-on-surface">Municipio</label>
+<div class="flex items-center bg-surface-container-low rounded-lg px-3 py-3 gap-2">
+<span class="material-symbols-outlined text-outline text-[20px]">location_city</span>
+<input class="bg-transparent w-full outline-none text-body-md text-on-surface placeholder:text-outline" placeholder="Municipio" type="text" value="Jarabacoa"/>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm">
+<label class="text-label-md text-on-surface">Dirección exacta</label>
+<div class="flex items-center bg-surface-container-low rounded-lg px-3 py-3 gap-2">
+<span class="material-symbols-outlined text-outline text-[20px]">home</span>
+<input class="bg-transparent w-full outline-none text-body-md text-on-surface placeholder:text-outline" placeholder="Calle, número, Edificio..." type="text" value="Calle Principal #14, Urbanización del Valle"/>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm">
+<label class="text-label-md text-on-surface">Punto de referencia</label>
+<div class="flex items-center bg-surface-container-low rounded-lg px-3 py-3 gap-2">
+<span class="material-symbols-outlined text-outline text-[20px]">near_me</span>
+<input class="bg-transparent w-full outline-none text-body-md text-on-surface placeholder:text-outline" placeholder="Ej. Al lado del colmado Don Pepe" type="text" value="Frente a la pequeña plaza comercial"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Step 2: Método de entrega -->
+<div class="flex flex-col gap-space-md hidden" id="checkout-step-2">
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-[0_4px_12px_rgba(27,67,50,0.06)] flex flex-col gap-space-md">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-forest-green" style="font-variation-settings: 'FILL' 1;">package_2</span>
+<h2 class="font-headline-md text-headline-sm text-forest-green">¿Cómo deseas recibirlo?</h2>
+</div>
+<label class="flex items-start gap-3 p-3 rounded-lg bg-surface-container-low cursor-pointer transition-all hover:bg-light-green/20">
+<input checked="" class="mt-1 accent-forest-green" name="delivery_method" type="radio"/>
+<div class="flex flex-col">
+<span class="font-headline-sm text-on-surface text-body-lg font-bold">Envío a domicilio directo</span>
+<span class="text-body-sm text-on-surface-variant">Recibe directo en la puerta de tu hogar u oficina en la ruta asignada.</span>
+<span class="text-label-sm text-forest-green mt-1 font-bold">RD$ 150.00 · Entrega estimada mañana</span>
+</div>
+</label>
+<label class="flex items-start gap-3 p-3 rounded-lg bg-surface-container-low cursor-pointer transition-all hover:bg-light-green/20">
+<input class="mt-1 accent-forest-green" name="delivery_method" type="radio"/>
+<div class="flex flex-col">
+<span class="font-headline-sm text-on-surface text-body-lg font-bold">Retiro en punto de entrega local</span>
+<span class="text-body-sm text-on-surface-variant">Pasa a retirar tu pedido sin costo por el centro de acopio comunitario.</span>
+<span class="text-label-sm text-forest-green mt-1 font-bold">Gratis · Disponible de 9:00 AM a 5:00 PM</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Step 3: Método de pago -->
+<div class="flex flex-col gap-space-md hidden" id="checkout-step-3">
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-[0_4px_12px_rgba(27,67,50,0.06)] flex flex-col gap-space-md">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-forest-green" style="font-variation-settings: 'FILL' 1;">payments</span>
+<h2 class="font-headline-md text-headline-sm text-forest-green">Selecciona tu pago</h2>
+</div>
+<label class="flex items-center gap-3 p-3 rounded-lg bg-surface-container-low cursor-pointer transition-all hover:bg-light-green/20">
+<input checked="" class="accent-forest-green" name="payment_method" type="radio"/>
+<span class="material-symbols-outlined text-forest-green">handshake</span>
+<div class="flex flex-col flex-1">
+<span class="font-headline-sm text-on-surface font-bold">Pago contra entrega</span>
+<span class="text-body-sm text-on-surface-variant">Paga en efectivo al recibir tu pedido en casa.</span>
+</div>
+</label>
+<label class="flex items-center gap-3 p-3 rounded-lg bg-surface-container-low cursor-pointer transition-all hover:bg-light-green/20">
+<input class="accent-forest-green" name="payment_method" type="radio"/>
+<span class="material-symbols-outlined text-forest-green">account_balance</span>
+<div class="flex flex-col flex-1">
+<span class="font-headline-sm text-on-surface font-bold">Transferencia bancaria</span>
+<span class="text-body-sm text-on-surface-variant">BHD León / Banreservas (Envías comprobante).</span>
+</div>
+</label>
+<label class="flex items-center gap-3 p-3 rounded-lg bg-surface-container-low cursor-pointer transition-all hover:bg-light-green/20">
+<input class="accent-forest-green" name="payment_method" type="radio"/>
+<span class="material-symbols-outlined text-forest-green">credit_card</span>
+<div class="flex flex-col flex-1">
+<span class="font-headline-sm text-on-surface font-bold">Tarjeta de crédito o débito</span>
+<span class="text-body-sm text-on-surface-variant">Pago seguro en línea mediante pasarela cifrada.</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Step 4: Confirmación / Resumen -->
+<div class="flex flex-col gap-space-md hidden" id="checkout-step-4">
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-[0_4px_12px_rgba(27,67,50,0.06)] flex flex-col gap-space-md">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-forest-green" style="font-variation-settings: 'FILL' 1;">receipt_long</span>
+<h2 class="font-headline-md text-headline-sm text-forest-green">Resumen del Pedido</h2>
+</div>
+<!-- Products list -->
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between py-2 bg-surface-container-low px-3 rounded-lg">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-lg bg-cover bg-center shrink-0" data-alt="Frescas fresas rojas cultivadas en Constanza en un empaque ecológico, listas para la venta." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCN0haL5KGadKoJLC4dBpqy3mXi_s0yHnhJ__jf0R_HifWe3gevoJXUcnEG7Erdvg_bzeQRDp276tCzYTGT6q13VThJXlMFwbLK8qyqa_0BVEXkMYvAq6MMfs8kD8w-UWFpM3SUf69AcyyQvgFBTZhXTtKXBpJsDqTerlxqggIafPTDUuaK_wDdIlAZCqS1oZ_kr98ET_OP_6VJg8lxhpZwIFg9QuYWoJd1DcW5mq3M')"></div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-on-surface font-bold">Fresas Orgánicas (2 lbs)</span>
+<span class="text-body-sm text-on-surface-variant">Prod. Don Julio · Constanza</span>
+</div>
+</div>
+<span class="font-headline-sm text-forest-green">RD$ 450</span>
+</div>
+<div class="flex items-center justify-between py-2 bg-surface-container-low px-3 rounded-lg">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-lg bg-cover bg-center shrink-0" data-alt="Manojo de cilantro fresco y verde brillante recién cosechado por agricultores locales." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAm4x_C4U6H6hLciYKqNaVO8phXrCPmBuA3QL1OcSNENsP406wVip22r9FZ9e1ubBq8Ab1WAqpp7iFxb0_c7Ga5HUUR9uHi_RT_ZUIziKz7QO0Zw02XRJ9kIj686JlZE4LzmOkERmyM2D-fzaYokBpY8gy_mMKvU5SQ-z7kvwW3aHkL9Dw7apPzPLgx7fKSeMXgv_ekd1f1infZiYw5UDscPM_T-XCD_dxqDVqMjwJX')"></div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-on-surface font-bold">Cilantro Fresco (3 manojos)</span>
+<span class="text-body-sm text-on-surface-variant">Prod. Finca Verde · Jarabacoa</span>
+</div>
+</div>
+<span class="font-headline-sm text-forest-green">RD$ 120</span>
+</div>
+<div class="flex items-center justify-between py-2 bg-surface-container-low px-3 rounded-lg">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-lg bg-cover bg-center shrink-0" data-alt="Aguacates criollos de cáscara verde y textura cremosa apilados rústicamente." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCPTBeQsBzS30B_HBSF6sMk3ePduuDuOPUWsbkjwsEsk11V1ZK_iCoLlv12u4B9BWP-DRHZ74joauPJiL-twKDAqh8ssnr98Byvdd5bnj7DE30aXOzrKRyKCBVpQtgROrs4A27T4gMcbG7uhhCJokbpw-XUy91nal0rA2DfuVrIUYwO3NU0PZVAwaJMDefaHhi4lthuWBIXbHa_6Ti2dmlRgWwD7aGDP4fPLOuGHlyQ')"></div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-on-surface font-bold">Aguacates Criollos (4 u.)</span>
+<span class="text-body-sm text-on-surface-variant">Prod. Asociación Moca</span>
+</div>
+</div>
+<span class="font-headline-sm text-forest-green">RD$ 280</span>
+</div>
+</div>
+<!-- Cost Breakdown -->
+<div class="flex flex-col gap-2 pt-2 border-t border-surface-container-high">
+<div class="flex justify-between text-body-md text-on-surface-variant">
+<span>Subtotal productos</span>
+<span>RD$ 850.00</span>
+</div>
+<div class="flex justify-between text-body-md text-on-surface-variant">
+<span>Entrega a domicilio</span>
+<span>RD$ 150.00</span>
+</div>
+<div class="flex justify-between text-headline-md text-forest-green font-bold pt-1">
+<span>Total a pagar</span>
+<span>RD$ 1,000.00</span>
+</div>
+</div>
+<!-- Method Summary Info -->
+<div class="bg-light-green/30 p-3 rounded-lg flex items-start gap-2 mt-2">
+<span class="material-symbols-outlined text-forest-green text-[20px]">info</span>
+<div class="flex flex-col text-body-sm text-on-surface">
+<span class="font-bold">Método de pago seleccionado:</span>
+<span>Pago contra entrega en efectivo</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Fixed Bar with Action Buttons -->
+<div class="fixed bottom-0 inset-x-0 bg-surface/90 backdrop-blur-md p-gutter pb-safe flex items-center justify-between gap-3 shadow-[0_-4px_16px_rgba(0,0,0,0.06)] z-40">
+<button class="px-4 py-3 rounded-xl bg-surface-container text-on-surface font-headline-sm flex items-center gap-1 opacity-50 cursor-not-allowed" disabled="" id="prev-btn" onclick="prevStep()">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>Atrás</span>
+</button>
+<button class="flex-1 py-3 px-4 rounded-xl bg-forest-green text-on-primary font-headline-sm flex items-center justify-center gap-2 shadow-sm transition-all hover:bg-forest-green/90" id="next-btn" onclick="nextStep()">
+<span id="next-btn-text">Continuar al método</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+<!-- Interactive Script -->
+<script>
+    let currentStep = 1;
+    const totalSteps = 4;
+
+    const stepTitles = [
+      "Continuar al método",
+      "Continuar al pago",
+      "Revisar resumen",
+      "Confirmar pedido"
+    ];
+
+    function updateSteps() {
+      for (let i = 1; i <= totalSteps; i++) {
+        const stepEl = document.getElementById(`checkout-step-${i}`);
+        const dotEl = document.getElementById(`step-dot-${i}`);
+        
+        if (i === currentStep) {
+          stepEl.classList.remove('hidden');
+          dotEl.className = "w-8 h-8 rounded-full bg-forest-green text-on-primary flex items-center justify-center font-headline-sm text-sm transition-all shadow-sm";
+        } else {
+          stepEl.classList.add('hidden');
+          if (i < currentStep) {
+            dotEl.className = "w-8 h-8 rounded-full bg-light-green text-forest-green flex items-center justify-center font-headline-sm text-sm transition-all";
+          } else {
+            dotEl.className = "w-8 h-8 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center font-headline-sm text-sm transition-all";
+          }
+        }
+      }
+
+      const prevBtn = document.getElementById('prev-btn');
+      if (currentStep === 1) {
+        prevBtn.disabled = true;
+        prevBtn.classList.add('opacity-50', 'cursor-not-allowed');
+      } else {
+        prevBtn.disabled = false;
+        prevBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+      }
+
+      const nextBtnText = document.getElementById('next-btn-text');
+      const nextBtn = document.getElementById('next-btn');
+      
+      if (currentStep === 4) {
+        nextBtnText.innerText = "Confirmar pedido";
+        nextBtn.onclick = function() {
+          alert('¡Pedido confirmado con éxito! Gracias por apoyar a los agricultores de Mano a Mano.');
+        };
+        nextBtn.className = "flex-1 py-3 px-4 rounded-xl bg-warm-orange text-on-primary font-headline-sm flex items-center justify-center gap-2 shadow-sm transition-all";
+      } else {
+        nextBtnText.innerText = stepTitles[currentStep - 1];
+        nextBtn.onclick = nextStep;
+        nextBtn.className = "flex-1 py-3 px-4 rounded-xl bg-forest-green text-on-primary font-headline-sm flex items-center justify-center gap-2 shadow-sm transition-all";
+      }
+      
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function nextStep() {
+      if (currentStep < totalSteps) {
+        currentStep++;
+        updateSteps();
+      }
+    }
+
+    function prevStep() {
+      if (currentStep > 1) {
+        currentStep--;
+        updateSteps();
+      }
+    }
+  </script>
+</div></main></body></html>

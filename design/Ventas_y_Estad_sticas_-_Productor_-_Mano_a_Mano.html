@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "warm-orange": "#E07A5F", "error-container": "#ffdad6", "on-background": "#1b1c1a", "on-surface-variant": "#414844", "on-tertiary-container": "#d29895", "on-primary-fixed": "#002114", "surface-dim": "#dbdad7", "primary-container": "#1b4332", "tertiary-fixed-dim": "#f5b7b4", "error": "#ba1a1a", "surface-tint": "#3f6653", "light-green": "#D8F3DC", "on-tertiary-fixed-variant": "#673a39", "outline-variant": "#c1c8c2", "on-primary-fixed-variant": "#274e3d", "inverse-primary": "#a5d0b9", "pure-white": "#FFFFFF", "secondary-fixed": "#b1f0ce", "cream-bg": "#FAF8F5", "primary": "#012d1d", "surface-container-lowest": "#ffffff", "on-tertiary": "#ffffff", "leaf-green": "#2D6A4F", "secondary-container": "#aeeecb", "tertiary-container": "#5a302f", "on-primary": "#ffffff", "on-secondary-container": "#316e52", "dark-gray": "#343A40", "primary-fixed-dim": "#a5d0b9", "outline": "#717973", "surface-container-high": "#eae8e5", "surface-container-low": "#f5f3f0", "primary-fixed": "#c1ecd4", "on-secondary-fixed": "#002114", "surface-container": "#efeeeb", "surface-bright": "#fbf9f6", "on-error-container": "#93000a", "forest-green": "#1B4332", "inverse-on-surface": "#f2f0ed", "on-primary-container": "#86af99", "tertiary": "#401b1b", "on-tertiary-fixed": "#331111", "inverse-surface": "#30312f", "secondary-fixed-dim": "#95d4b3", "on-secondary-fixed-variant": "#0e5138", "on-error": "#ffffff", "surface-variant": "#e4e2df", "surface-container-highest": "#e4e2df", "on-secondary": "#ffffff", "tertiary-fixed": "#ffdad8", "secondary": "#2c694e", "on-surface": "#1b1c1a", "background": "#fbf9f6", "surface": "#fbf9f6" }, borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" }, spacing: { "space-xl": "2rem", "space-md": "1rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "space-lg": "1.5rem", gutter: "1rem", margin: "1rem" }, fontFamily: { "body-sm": ["Inter"], "headline-md": ["Plus Jakarta Sans"], "label-sm": ["Inter"], "headline-sm": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-lg": ["Inter"], "label-md": ["Inter"], "body-md": ["Inter"], body: ["Inter"], headline: ["Plus Jakarta Sans"] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary font-headline font-bold">JD</div><div class="flex flex-col"><span class="text-body-sm text-on-surface-variant">Buenos días,</span><span class="text-label-md font-headline font-bold text-on-surface">Finca Don Juan</span></div></div><div class="flex items-center gap-space-sm"><button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface relative"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-warm-orange"></span></button></div></div></header><main class="flex flex-col relative w-full px-gutter pt-16 pb-24 bg-surface flex-1"><div class="flex flex-col w-full pb-6">
+<!-- Header / Title section -->
+<div class="flex flex-col gap-space-xs mb-space-md">
+<div class="flex items-center justify-between">
+<div>
+<h1 class="font-headline-lg-mobile text-on-surface">Ventas y Estadísticas</h1>
+<p class="font-body-sm text-on-surface-variant">Rendimiento financiero de tu producción</p>
+</div>
+<button class="flex items-center gap-space-xs px-space-md py-space-sm bg-primary text-on-primary rounded-xl font-label-md shadow-sm active:scale-95 transition-transform" onclick="alert('Reporte generado exitosamente en formato PDF')">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Exportar</span>
+</button>
+</div>
+</div>
+<!-- 1. Selector de período de tiempo -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-space-xs mb-space-md no-scrollbar">
+<button class="px-space-md py-space-xs rounded-full font-label-sm bg-primary text-on-primary whitespace-nowrap shadow-sm transition-all period-btn" onclick="setActivePeriod(this)">Esta semana</button>
+<button class="px-space-md py-space-xs rounded-full font-label-sm bg-surface-container text-on-surface whitespace-nowrap transition-all period-btn" onclick="setActivePeriod(this)">Este mes</button>
+<button class="px-space-md py-space-xs rounded-full font-label-sm bg-surface-container text-on-surface whitespace-nowrap transition-all period-btn" onclick="setActivePeriod(this)">Este año</button>
+<button class="px-space-md py-space-xs rounded-full font-label-sm bg-surface-container text-on-surface whitespace-nowrap transition-all period-btn" onclick="setActivePeriod(this)">Personalizado</button>
+</div>
+<!-- 2. Resumen de ingresos totales & Satisfacción del comprador -->
+<div class="grid grid-cols-2 gap-space-md mb-space-md">
+<!-- Ingresos Totales Card -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_4px_12px_rgba(27,67,50,0.06)] flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-sm text-on-surface-variant">Ingresos Totales</span>
+<div class="w-8 h-8 rounded-full bg-light-green flex items-center justify-center text-leaf-green">
+<span class="material-symbols-outlined text-[18px]">payments</span>
+</div>
+</div>
+<div>
+<span class="font-headline-md text-on-surface">RD$ 45,800</span>
+<div class="flex items-center gap-1 mt-space-xs text-leaf-green font-label-sm">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+<span>+12% vs mes ant.</span>
+</div>
+</div>
+<div class="mt-space-sm pt-space-xs border-t border-surface-container text-[11px] text-on-surface-variant">
+<span>34 pedidos completados</span>
+</div>
+</div>
+<!-- Satisfacción del Comprador Card -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_4px_12px_rgba(27,67,50,0.06)] flex flex-col justify-between">
+<div class="flex items-center justify-between mb-space-xs">
+<span class="font-label-sm text-on-surface-variant">Satisfacción</span>
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed flex items-center justify-center text-warm-orange">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-md text-on-surface">4.9</span>
+<span class="text-warm-orange material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-label-sm text-on-surface-variant mt-1">Basado en 120 reseñas</p>
+</div>
+<div class="mt-space-sm pt-space-xs border-t border-surface-container text-[11px] text-leaf-green font-medium">
+<span>98% compradores felices</span>
+</div>
+</div>
+</div>
+<!-- 3. Gráfico interactivo detallado de ingresos -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_4px_12px_rgba(27,67,50,0.06)] mb-space-md">
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<h2 class="font-headline-sm text-on-surface">Flujo de Ingresos</h2>
+<p class="font-body-sm text-on-surface-variant">Evolución diaria de ventas</p>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container p-1 rounded-lg">
+<button class="px-space-sm py-1 rounded-md text-[11px] font-medium bg-surface-container-lowest text-on-surface shadow-xs chart-tab transition-all" onclick="switchChartTab('semana', this)">Semana</button>
+<button class="px-space-sm py-1 rounded-md text-[11px] font-medium text-on-surface-variant chart-tab transition-all" onclick="switchChartTab('mes', this)">Mes</button>
+</div>
+</div>
+<!-- Inline SVG Chart -->
+<div class="w-full h-44 flex flex-col justify-end">
+<svg class="w-full h-32 overflow-visible" viewbox="0 0 350 140">
+<defs>
+<lineargradient id="chartGradient" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#1B4332" stop-opacity="0.25"></stop>
+<stop offset="100%" stop-color="#1B4332" stop-opacity="0.0"></stop>
+</lineargradient>
+</defs>
+<!-- Background grid lines -->
+<line stroke="#efeeeb" stroke-dasharray="4" x1="0" x2="350" y1="20" y2="20"></line>
+<line stroke="#efeeeb" stroke-dasharray="4" x1="0" x2="350" y1="65" y2="65"></line>
+<line stroke="#efeeeb" stroke-dasharray="4" x1="0" x2="350" y1="110" y2="110"></line>
+<!-- Area path -->
+<path d="M 10 100 Q 60 40 110 70 T 210 30 T 310 50 L 310 120 L 10 120 Z" fill="url(#chartGradient)"></path>
+<!-- Line path -->
+<path d="M 10 100 Q 60 40 110 70 T 210 30 T 310 50" fill="none" stroke="#1B4332" stroke-linecap="round" stroke-width="3"></path>
+<!-- Data points -->
+<g class="cursor-pointer">
+<circle cx="10" cy="100" fill="#012d1d" r="4" stroke="#FFFFFF" stroke-width="2"></circle>
+<circle cx="68" cy="55" fill="#012d1d" r="4" stroke="#FFFFFF" stroke-width="2"></circle>
+<circle cx="126" cy="70" fill="#012d1d" r="4" stroke="#FFFFFF" stroke-width="2"></circle>
+<circle cx="184" cy="45" fill="#012d1d" r="4" stroke="#FFFFFF" stroke-width="2"></circle>
+<circle cx="242" cy="30" fill="#E07A5F" r="5" stroke="#FFFFFF" stroke-width="2"></circle>
+<circle cx="300" cy="50" fill="#012d1d" r="4" stroke="#FFFFFF" stroke-width="2"></circle>
+</g>
+</svg>
+<!-- X Axis Labels -->
+<div class="flex justify-between text-[10px] text-on-surface-variant px-1 pt-space-xs border-t border-surface-container">
+<span>Lun</span>
+<span>Mar</span>
+<span>Mié</span>
+<span>Jue</span>
+<span>Vie</span>
+<span>Sáb</span>
+<span>Dom</span>
+</div>
+</div>
+</div>
+<!-- 4. Desglose de productos más vendidos -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-[0_4px_12px_rgba(27,67,50,0.06)] mb-space-md">
+<div class="flex items-center justify-between mb-space-sm">
+<h2 class="font-headline-sm text-on-surface">Productos Más Vendidos</h2>
+<span class="text-label-sm text-leaf-green font-medium">Top 3</span>
+</div>
+<div class="flex flex-col gap-space-sm">
+<!-- Product 1 -->
+<div class="flex items-center justify-between p-space-sm bg-surface-container-low rounded-xl">
+<div class="flex items-center gap-space-sm">
+<img class="w-12 h-12 rounded-lg object-cover" data-alt="A macro shot of premium organic Arabica coffee beans glistening under soft morning light, surrounded by lush green foliage in a sustainable Dominican farm, earthy brown tones mixed with rich forest green accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXTxEhZa1puJJOP3PQMCfnIf5IEhGgTc5UxaDqNbn4u192eXpdE0PuVMq2qXCNLBuDM0DujKXkWOxQz1G0XcXHaWPIqIMgeK0Lid0DmQcny7s5kaAhfVoMNoU8ssYbpMF_4CI1AUTw71zDnGI7SADFRV0faa_uvkFE2_DFOhs4Zj5o1ldzpH6gdAGVbbvAkjQd0RHAWz1M-KvxL4lSoxuAxZo-BZKFljwu3siQKcK9"/>
+<div>
+<h3 class="font-label-md text-on-surface">Café Arábica Orgánico</h3>
+<p class="font-body-sm text-on-surface-variant">145 kg vendidos</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-md text-primary font-bold">RD$ 21,750</span>
+<span class="block text-[10px] text-leaf-green">47% del total</span>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="flex items-center justify-between p-space-sm bg-surface-container-low rounded-xl">
+<div class="flex items-center gap-space-sm">
+<img class="w-12 h-12 rounded-lg object-cover" data-alt="Fresh raw green plantains neatly stacked in a rustic wooden crate at a vibrant local Caribbean market, natural sunlight highlighting the textured skin, warm earthy palette with vibrant green leaves." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEeeMmarcDnOPiQ5IDfoZKNykghkOystUkIczWsnje5iy5cmg9Gzf0WfkEvGgHUzQMqNRcFEaGM1R1FkcCm69Gto9ft5t9kiIZXi77UoN42DwqeGUO5wwC5urSeRBW2y_EO5nt38OeEtTttGC7IqYpE_hQxURWstxvoHRtdNCqS9j5Z2MTdpgbB6THv71nCJwbYQbAfYuduZrcXbBpoR2hW0cCdMy1HEw9UsJDVDEk"/>
+<div>
+<h3 class="font-label-md text-on-surface">Plátanos Verdes</h3>
+<p class="font-body-sm text-on-surface-variant">320 unidades</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-md text-primary font-bold">RD$ 14,400</span>
+<span class="block text-[10px] text-leaf-green">31% del total</span>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="flex items-center justify-between p-space-sm bg-surface-container-low rounded-xl">
+<div class="flex items-center gap-space-sm">
+<img class="w-12 h-12 rounded-lg object-cover" data-alt="Ripe Hass avocados sliced in half showcasing bright green creamy flesh and textured dark pebbled skin, resting on a rustic farm table with warm natural lighting and soft shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMDKNtiZTarVM7aLJi44jcfGtDNz19Vrc8bfH4LqEpXPX3pjPb5sP-nc7n6lQa6aViRowXYYzoFuuJWpQpBAC2x1UfhulCV4Kl3FUHN67tj70LegTnBU51HE3C9Wg8OKgu8OHbLSQA870CvXb5rBJ15T0t4jRtR1Rmy928exRSgxZU-YxyeVZA_EpYVzOByM3-XshNw27c3lpQUEXVqvfDTQcbJ_d_mglQhWa1TUUj"/>
+<div>
+<h3 class="font-label-md text-on-surface">Aguacates Hass</h3>
+<p class="font-body-sm text-on-surface-variant">85 unidades</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-md text-primary font-bold">RD$ 9,650</span>
+<span class="block text-[10px] text-leaf-green">22% del total</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick tip / Delight banner -->
+<div class="bg-primary-container text-on-primary p-space-md rounded-xl flex items-center gap-space-md shadow-sm">
+<div class="w-10 h-10 rounded-full bg-light-green/20 flex items-center justify-center shrink-0 text-light-green">
+<span class="material-symbols-outlined text-[20px]">lightbulb</span>
+</div>
+<div class="flex-1">
+<h4 class="font-label-md text-pure-white mb-0.5">¡Gran desempeño!</h4>
+<p class="font-body-sm text-on-primary-container">Tus ventas aumentaron un 15% los fines de semana. Considera reabastecer tu stock de Café Arábica.</p>
+</div>
+</div>
+<script>
+    function setActivePeriod(btn) {
+      document.querySelectorAll('.period-btn').forEach(b => {
+        b.classList.remove('bg-primary', 'text-on-primary');
+        b.classList.add('bg-surface-container', 'text-on-surface');
+      });
+      btn.classList.remove('bg-surface-container', 'text-on-surface');
+      btn.classList.add('bg-primary', 'text-on-primary');
+    }
+
+    function switchChartTab(tab, btn) {
+      document.querySelectorAll('.chart-tab').forEach(t => {
+        t.classList.remove('bg-surface-container-lowest', 'text-on-surface', 'shadow-xs');
+        t.classList.add('text-on-surface-variant');
+      });
+      btn.classList.add('bg-surface-container-lowest', 'text-on-surface', 'shadow-xs');
+      btn.classList.remove('text-on-surface-variant');
+    }
+  </script>
+</div></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-1px_8px_rgba(0,0,0,0.04)]" data-active-classes="text-leaf-green bg-leaf-green/10 font-bold"><div class="flex justify-around items-center h-20 px-space-xs"><a class="flex flex-col items-center justify-center gap-space-xs w-12 h-14 rounded-xl text-on-surface-variant transition-all" data-path="inicio" href="#"><span class="material-symbols-outlined text-[22px]">home</span><span class="text-[10px]">Inicio</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-12 h-14 rounded-xl text-on-surface-variant transition-all" data-path="productos" href="#"><span class="material-symbols-outlined text-[22px]">inventory_2</span><span class="text-[10px]">Productos</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-12 h-14 rounded-xl text-on-surface-variant transition-all" data-path="inventario-cosechas" href="#"><span class="material-symbols-outlined text-[22px]">agriculture</span><span class="text-[10px]">Cosechas</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-12 h-14 rounded-xl bg-primary text-on-primary shadow-lg transition-all" data-path="publicar" href="#"><span class="material-symbols-outlined text-[26px]">add</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-12 h-14 rounded-xl text-on-surface-variant transition-all" data-path="ventas-estadisticas" href="#"><span class="material-symbols-outlined text-[22px]">bar_chart</span><span class="text-[10px]">Ventas</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-12 h-14 rounded-xl text-on-surface-variant transition-all" data-path="pedidos" href="#"><span class="material-symbols-outlined text-[22px]">receipt_long</span><span class="text-[10px]">Pedidos</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-12 h-14 rounded-xl text-on-surface-variant transition-all" data-path="perfil" href="#"><span class="material-symbols-outlined text-[22px]">person</span><span class="text-[10px]">Perfil</span></a></div></nav></body></html>
