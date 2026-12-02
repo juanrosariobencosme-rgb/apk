@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Mano a Mano</string>
-    <string name="title_activity_main">Mano a Mano</string>
+    <string name="app_name">De Mano en Mano</string>
+    <string name="title_activity_main">De Mano en Mano</string>
     <string name="package_name">com.manoamano.app</string>
     <string name="custom_url_scheme">com.manoamano.app</string>
 </resources>

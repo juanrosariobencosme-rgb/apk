@@ -8,7 +8,7 @@ El proyecto ya incluye tanto la compilación web optimizada (`dist/`) con soport
 
 Este modo incluye cuentas, productos y pedidos ficticios para probar los flujos principales de comprador y productor sin un servidor. Los cambios se guardan localmente en ese dispositivo; no se sincronizan entre teléfonos ni usuarios. No se conectan pagos reales ni funciones que dependan del backend. No uses esta APK como versión de producción.
 
-La demo 1.6 incluye publicaciones con descuento y muestra las fotos de perfil en los chats y pedidos locales. Para compartir esos datos entre teléfonos se necesita compilar el modo conectado con un backend HTTPS configurado.
+La demo 1.7 incluye publicaciones con descuento, el logo actualizado de De Mano en Mano y fotos de perfil en chats y pedidos locales. Para compartir esos datos entre teléfonos se necesita compilar el modo conectado con un backend HTTPS configurado.
 
 En Windows PowerShell:
 
